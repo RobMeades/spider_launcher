@@ -15,3 +15,5 @@ Use 15% in-fill, fastest speed, no supports required, brim if you think you need
 - `spider_launcher_winch_mount_motor_side.stl`: there is no way around having supports everywhere for this one,
 - `spider_launcher_winch_mount_non-motor_side_upper.stl`, `spider_launcher_winch_mount_non-motor_side_lower.stl`, `spider_launcher_winch_wheel.stl`, `spider_launcher_winch_wheel_nylon_line_bead_x2.stl`, `spider_launcher_box_speaker_housing.stl` and `spider_launcher_box_speaker_front.stl` will require supports on the print bed.
 - `spider_launcher_box_lid.stl`: supports will be rquired on the print bed and, since this is such a wide part, depending on your ASA printing situation, you may find it necessary to reduce the in-fill to 5% to get the part to print without warping away from the print bed.
+
+Note: the motor-side winch cover was added somewhat as an after-thought, for improved weather-proofing when the spider launcher became the [present launcher](https://www.meades.org/misc/christmas_2026/christmas_2026.html#presents_to_the_moon).  It should be lightly tacked in place with your favourite not-too-difficult-to-remove glue.
