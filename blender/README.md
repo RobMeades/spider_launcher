@@ -25,12 +25,10 @@ Two M5 nuts should be slotted into the traps inside the rear front of `spider_la
 
 With the pole in the desired position, the M6 wing nuts should be tightened to fix the lengths of the stays.
 
-<img src="/pictures_for_readme/wood_cut.jpg" alt="Wood cut" style="width:100%; height:auto;">
+<img src="pictures_for_readme/wood_cut.jpg" alt="Wood cut" style="width:100%; height:auto;">
 
-<img src="/pictures_for_readme/nuts_trapped.jpg" alt="Trapped nuts in the rear front of the front pole bracket" style="width:100%; height:auto;">
+<img src="pictures_for_readme/nuts_trapped.jpg" alt="Trapped nuts in the rear front of the front pole bracket" style="width:100%; height:auto;">
 
-<img src="/pictures_for_readme/stays_assembled.jpg" alt="Stays assembled, not yet painted" style="width:100%; height:auto;">
+<img src="pictures_for_readme/stays_assembled.jpg" alt="Stays assembled, not yet painted" style="width:100%; height:auto;">
 
-<img src="/pictures_for_readme/fully_assembled.jpg" alt="Fully assembled, not yet painted" style="width:100%; height:auto;">
-
-
+<img src="pictures_for_readme/fully_assembled.jpg" alt="Fully assembled, not yet painted" style="width:100%; height:auto;">
