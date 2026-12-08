@@ -31,4 +31,6 @@ With the pole in the desired position, the M6 wing nuts should be tightened to f
 
 <img src="pictures_for_readme/stays_assembled.jpg" alt="Stays assembled, not yet painted" style="width:100%; height:auto;">
 
-<img src="pictures_for_readme/fully_assembled.jpg" alt="Fully assembled, not yet painted" style="width:100%; height:auto;">
+<img src="pictures_for_readme/fully_assembled.jpg" alt="Fully assembled" style="width:100%; height:auto;">
+
+<img src="pictures_for_readme/fitted.jpg" alt="Fitted" style="width:100%; height:auto;">
